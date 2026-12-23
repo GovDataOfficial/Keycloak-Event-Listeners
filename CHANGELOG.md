@@ -3,6 +3,11 @@
 
 ## unreleased
 
+## 7.14.3 2026-12-21
+
+* Update keycloak version to 26.8.4
+* Updates jackson (fixes CVE-2026-54512)
+
 ## 7.14.2 2026-11-11
 
 * Update keycloak version to 26.8.2
