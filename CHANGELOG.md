@@ -1,5 +1,12 @@
 # Changelog
 
+
+## unreleased
+
+## 7.14.2 2026-11-11
+
+* Update keycloak version to 26.8.2
+
 ## 7.14.1 2026-04-24
 
 * Update keycloak version to 26.6.3
